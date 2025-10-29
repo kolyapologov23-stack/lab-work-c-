@@ -1,0 +1,14 @@
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\bin\Debug\net9.0\лабаос 3.exe
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\bin\Debug\net9.0\лабаос 3.deps.json
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\bin\Debug\net9.0\лабаос 3.runtimeconfig.json
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\bin\Debug\net9.0\лабаос 3.dll
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\bin\Debug\net9.0\лабаос 3.pdb
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.AssemblyInfoInputs.cache
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.AssemblyInfo.cs
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.csproj.CoreCompileInputs.cache
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.dll
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\refint\лабаос 3.dll
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.pdb
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\лабаос 3.genruntimeconfig.cache
+C:\Users\Professional\OneDrive\Desktop\лабы вуз\лабаос 3\лабаос 3\obj\Debug\net9.0\ref\лабаос 3.dll
